@@ -58,6 +58,7 @@ TechStack
 |CI/CD|Github Actions|[빌드 자동화](https://velog.io/@guysang/%E3%85%A3)|
 |Test|||
 |Logging|Timber||
+
 -🔧 Android Architecture 구조도
 
 대충 이미지
@@ -71,6 +72,7 @@ TechStack
 |Test|||
 |Load Test|||
 |CI/CD|||
+
 -🔧 Server Architecture 구조도
 
 대충 이미지
