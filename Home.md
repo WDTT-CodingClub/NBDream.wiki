@@ -51,7 +51,7 @@ TechStack
 |--|--|--|
 |Architecture|CleanArchitecture, MVVM| 뭐 블로그 기록했다거나, 팀 노션에 작성했다거나 링크|
 |DI|Hilt||
-|Network|Retrofit, OkHttp||
+|Network|Retrofit, OkHttpm Ktor||
 |Asynchronous|Coroutines, Flow||
 |Jetpack|Compose, DataStore||
 |Image|Coil||
