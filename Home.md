@@ -78,6 +78,6 @@ TechStack
 대충 이미지
 
 
-Team.ComposeCoffee (추후 변경 가능)
+Team.WooDangTangTang CodingClub
 -
 대충 팀소개
